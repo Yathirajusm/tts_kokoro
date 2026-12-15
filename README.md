@@ -40,9 +40,3 @@ Open up your terminal pipeline where app.py is located and execute the Streamlit
 streamlit run app.py
 app.py
 This automatically boots a local development server and displays an interactive viewport URL (typically at http://localhost:8501).
-
-
-
-
-
-<img width="468" height="643" alt="image" src="https://github.com/user-attachments/assets/b3d53d20-ec5c-41ea-8800-1af4b3025223" />
